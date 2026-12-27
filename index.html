@@ -1,0 +1,152 @@
+<!doctype html><html lang="ur"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Computer Hunar Institute — Courses, Typing Demo (Sample)</title>
+<meta name="description" content="Computer institute sample website — course filter, typing speed demo, WhatsApp admission.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#070d18;color:#e6f1ff;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(#38bdf812 1px,transparent 1px),linear-gradient(90deg,#38bdf812 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.wrap{max-width:1120px;margin:auto;padding:0 18px;position:relative}a{color:inherit}
+.mono{font-family:Consolas,'Courier New',monospace}
+.top{position:sticky;top:0;z-index:20;background:rgba(7,13,24,.92);backdrop-filter:blur(10px);border-bottom:1px solid #38bdf844}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;gap:10px}
+.logo{font-weight:900}.logo span{color:#38bdf8}.logo i{color:#4ade80;font-style:normal}
+.btn{display:inline-block;background:#38bdf8;color:#04121f;padding:14px 24px;border-radius:10px;font-weight:900;text-decoration:none;border:0;cursor:pointer;min-height:48px;transition:.2s;box-shadow:0 0 0 #38bdf800}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 34px #38bdf855}.btn.green{background:#4ade80}
+.hero{padding:72px 0 84px;position:relative}
+.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+h1{font-size:clamp(38px,6.5vw,68px);line-height:1.05;margin:14px 0}h1 span{color:#38bdf8}h1 em{color:#4ade80;font-style:normal}
+.hero p{line-height:1.75;color:#b9d2ee;font-size:17px;max-width:560px}
+.sample{background:#facc15;color:#141414;font-size:11px;font-weight:900;padding:3px 9px;border-radius:99px;vertical-align:middle}
+.term{background:#0b1526;border:1px solid #38bdf866;border-radius:16px;overflow:hidden;box-shadow:0 30px 70px #000c;transform:perspective(900px) rotateY(-6deg) rotateX(2deg);transition:.4s}
+.term:hover{transform:perspective(900px) rotateY(0) rotateX(0)}
+.termBar{background:#111f38;padding:11px 16px;display:flex;gap:8px;align-items:center}.dot{width:12px;height:12px;border-radius:50%}
+.termBody{padding:22px;font-size:15px;line-height:1.9;min-height:230px}.g{color:#4ade80}.b{color:#38bdf8}.y{color:#facc15}.p{color:#f472b6}
+.cursor{display:inline-block;width:9px;height:18px;background:#4ade80;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.chips{margin-top:22px}.chip{display:inline-block;border:1px solid #38bdf866;color:#bfe6ff;border-radius:99px;padding:8px 15px;margin:4px;animation:float 4.5s ease-in-out infinite alternate;background:#0b1526}
+@keyframes float{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+.marq{background:#0b1526;border-block:1px solid #38bdf844;color:#7dd3fc;overflow:hidden;white-space:nowrap;padding:11px 0}
+.marq div{display:inline-block;animation:mq 24s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:62px 0}h2{font-size:clamp(28px,4.5vw,44px);margin:0 0 8px}h2 span{color:#38bdf8}.sub{line-height:1.7;color:#b9d2ee;max-width:700px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}.tab{padding:13px 20px;border-radius:99px;border:1px solid #38bdf866;background:#0b1526;color:#dbeafe;font-weight:800;cursor:pointer;min-height:48px}
+.tab.on{background:#38bdf8;color:#04121f}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.course{background:linear-gradient(160deg,#0e1c33,#0a1424);border:1px solid #38bdf844;border-radius:18px;padding:24px;cursor:pointer;transition:.3s;transform-style:preserve-3d}
+.course:hover{border-color:#38bdf8;box-shadow:0 22px 46px #000a}.course .ic{font-size:36px}.course p{color:#b9d2ee;line-height:1.6;font-size:14px}
+.price{font-size:24px;color:#4ade80;font-weight:900}.tag{font-size:12px;color:#7dd3fc}
+.panel{background:#0b1526;border:1px solid #38bdf855;border-radius:22px;padding:30px;display:grid;grid-template-columns:1.15fr .85fr;gap:28px}
+label{font-weight:800;display:block;margin:16px 0 7px}
+input,select,textarea{width:100%;padding:14px;border:1px solid #38bdf866;border-radius:10px;font-size:16px;min-height:48px;background:#070d18;color:#e6f1ff}
+.sentence{background:#070d18;border:1px dashed #38bdf866;border-radius:12px;padding:18px;font-size:19px;line-height:1.7}
+.sentence .ok{color:#4ade80}.sentence .bad{color:#f87171;text-decoration:underline}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px}.stat{background:#070d18;border:1px solid #38bdf844;border-radius:14px;padding:14px 18px;min-width:118px}
+.stat b{font-size:28px;color:#38bdf8;display:block}.stat span{font-size:12px;color:#93b8dc}
+.slip{background:#04121f;border:1px solid #4ade8066;border-radius:16px;padding:22px;line-height:1.9;height:fit-content;position:sticky;top:84px}
+.slip b{color:#4ade80}.reveal{opacity:0;transform:translateY(32px);transition:.8s}.reveal.in{opacity:1;transform:none}
+footer{border-top:1px solid #38bdf833;text-align:center;padding:36px 18px;line-height:1.8;color:#93b8dc;position:relative}
+.wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#06351a;font-weight:900;padding:15px 20px;border-radius:999px;text-decoration:none;box-shadow:0 14px 30px #000a}
+@media(max-width:900px){.heroGrid,.panel{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.term{transform:none}.slip{position:static}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header class="top"><div class="wrap"><div class="logo mono">&lt;<span>Computer</span> <i>Hunar</i> /&gt;</div><a class="btn green" href="#admission">Admission Lein</a></div></header>
+<div class="hero"><div class="wrap heroGrid"><div>
+<span class="sample">SAMPLE WEBSITE</span>
+<h1>Computer seekho,<br><span>hunar</span> banao,<br><em>rozgar</em> kamao.</h1>
+<p>Office kaam, design, freelancing aur programming — beginner se certificate tak. Neeche apni typing speed bhi test karke dekhein, bilkul muft demo.</p>
+<a class="btn" href="#courses">Courses Dekhein</a> <a class="btn green" href="#typing">Typing Test Karein ⌨️</a>
+<div class="chips"><span class="chip mono">MS Office</span><span class="chip mono" style="animation-delay:.7s">Freelancing</span><span class="chip mono" style="animation-delay:1.3s">Web Design</span><span class="chip mono" style="animation-delay:1.9s">Certificate</span></div>
+</div>
+<div class="term"><div class="termBar"><span class="dot" style="background:#f87171"></span><span class="dot" style="background:#facc15"></span><span class="dot" style="background:#4ade80"></span><span class="mono" style="margin-left:8px;color:#93b8dc">hunar — terminal</span></div>
+<div class="termBody mono" id="termBody"></div></div>
+</div></div>
+<div class="marq mono"><div>$ admission_open --course=office,design,freelancing,programming &nbsp;•&nbsp; $ certificate=yes &nbsp;•&nbsp; $ admission_open --course=office,design,freelancing,programming &nbsp;•&nbsp; $ certificate=yes &nbsp;</div></div>
+<section id="courses"><div class="wrap reveal"><h2>Courses <span>filter karke</span> dekhein</h2>
+<p class="sub">Tab dabayein, sirf wahi courses dikhenge. Card par click karne se admission slip bhar jayegi. Fees Sample hain.</p>
+<div class="tabs" id="tabs"></div><div class="grid" id="courseGrid"></div></div></section>
+<section id="typing" style="background:#0a1424"><div class="wrap reveal"><h2>⌨️ Typing speed <span>demo test</span></h2>
+<p class="sub">Neeche wala jumla box mein type karein. Sahi harf hara, ghalat laal hoga. Speed aur accuracy live niklegi — ye sirf demo hai, koi data save nahi hota.</p>
+<div class="panel"><div>
+<div class="sentence mono" id="sentence"></div>
+<label>Yahan type karein</label><input id="typeBox" class="mono" placeholder="Upar wala jumla yahan likhein..." autocomplete="off">
+<div class="stats">
+<div class="stat"><b id="wpm">0</b><span>Speed (WPM)</span></div>
+<div class="stat"><b id="acc">100%</b><span>Accuracy</span></div>
+<div class="stat"><b id="secs">0s</b><span>Waqt</span></div>
+</div>
+<p id="verdict" style="line-height:1.7"></p>
+<button class="btn" id="again" type="button">Naya Jumla ↻</button>
+</div><div class="slip mono"><b>// skill_demo.js</b><br>Typing achi ho to office aur data-entry kaam asaan milta hai.<br><br>Hamare <b>Computer Basics + Typing</b> course mein roz practice karwayi jati hai (Sample tafseel).<br><br><a href="#admission" style="color:#38bdf8">Admission form bharein →</a></div></div></div></section>
+<section id="admission"><div class="wrap reveal"><h2>Admission <span>form</span></h2>
+<p class="sub">Submit par admission ki tafseel WhatsApp par jayegi. Fees JazzCash / Easypaisa / Cash, qiston ki sahulat pooch sakte hain.</p>
+<div class="panel"><form id="form">
+<label>Student ka naam</label><input id="name" required placeholder="Masalan: Ali Hamza">
+<label>Mobile / WhatsApp number</label><input id="phone" required inputmode="tel" placeholder="03XX-XXXXXXX">
+<label>Course chunein</label><select id="courseSel"></select>
+<label>Pasandeeda waqt</label><select id="time"><option>Subah 9 – 11</option><option>Dopahar 12 – 2</option><option>Shaam 4 – 6</option><option>Raat 7 – 9</option></select>
+<label>Note</label><textarea id="note" rows="3" placeholder="Pehle kabhi computer nahi chalaya..."></textarea>
+<br><button class="btn green" type="submit" style="width:100%">WhatsApp Par Admission Bhejein</button>
+</form><div class="slip mono" id="slip"></div></div></div></section>
+<footer>Computer Hunar Institute <span class="sample">SAMPLE</span><br>Pakistan • WhatsApp: 0305 8545286 • JazzCash / Easypaisa / Cash<br>Fees aur course tafseel Sample hain — asal maloomat client dega.</footer>
+<a class="wa" href="https://wa.me/923058545286?text=Assalamualaikum!%20Computer%20course%20ki%20maloomat%20chahiye." target="_blank" rel="noopener">WhatsApp Karein</a>
+<script>
+/* ===== CLIENT SETTINGS / CONFIG — sirf yahan se badlein ===== */
+const CONFIG={
+ business:"Computer Hunar Institute",
+ whatsapp:"923058545286",
+ courses:[
+  {name:"Computer Basics + Typing",icon:"⌨️",cat:"Beginner",months:2,fee:12000,desc:"Computer chalana, files, internet aur tez typing."},
+  {name:"MS Office (Word, Excel, PowerPoint)",icon:"📊",cat:"Office",months:3,fee:18000,desc:"Daftar ka kaam, hisab kitab aur presentation."},
+  {name:"Graphic Design (Photoshop)",icon:"🎨",cat:"Design",months:4,fee:30000,desc:"Poster, banner aur social media design."},
+  {name:"Freelancing Starter",icon:"💼",cat:"Freelancing",months:2,fee:20000,desc:"Fiverr/Upwork profile, gig aur pehla order."},
+  {name:"Web Design (HTML/CSS)",icon:"🌐",cat:"Programming",months:4,fee:35000,desc:"Apni website banana, step by step."},
+  {name:"Accounting Software (Tally/QuickBooks)",icon:"🧾",cat:"Office",months:3,fee:22000,desc:"Dukaan aur company ka hisab software par."}
+ ],
+ sentences:[
+  "mehnat karne wala kabhi khali haath nahi rehta",
+  "computer seekhna aaj ke dor ki sab se bari zaroorat hai",
+  "roz thodi practice se typing tez ho jati hai",
+  "hunar seekho aur apna mustaqbil khud banao"
+ ]};
+/* ===== CONFIG KHATAM ===== */
+const $=id=>document.getElementById(id),fmt=n=>"Rs "+n.toLocaleString("en-PK");
+let sel=0,filter="Sab";
+const cats=["Sab",...new Set(CONFIG.courses.map(c=>c.cat))];
+$("tabs").innerHTML=cats.map(c=>`<button type="button" class="tab${c==="Sab"?" on":""}" data-c="${c}">${c}</button>`).join("");
+$("courseSel").innerHTML=CONFIG.courses.map((c,i)=>`<option value="${i}">${c.icon} ${c.name} — ${fmt(c.fee)} (Sample)</option>`).join("");
+function renderCourses(){
+ $("courseGrid").innerHTML=CONFIG.courses.map((c,i)=>({c,i})).filter(x=>filter==="Sab"||x.c.cat===filter)
+ .map(({c,i})=>`<article class="course tilt" data-i="${i}"><div class="ic">${c.icon}</div><div class="tag mono">${c.cat} • ${c.months} mahine</div><h3>${c.name}</h3><p>${c.desc}</p><div class="price">${fmt(c.fee)} <span class="sample">SAMPLE</span></div><p style="color:#38bdf8"><b>Click karke admission bharein →</b></p></article>`).join("");
+ document.querySelectorAll(".course").forEach(card=>{card.onclick=()=>{sel=+card.dataset.i;$("courseSel").value=sel;renderSlip();document.getElementById("admission").scrollIntoView({behavior:"smooth"});};
+  card.addEventListener("pointermove",e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(700px) rotateY(${x*9}deg) rotateX(${-y*9}deg) translateY(-4px)`;});
+  card.addEventListener("pointerleave",()=>card.style.transform="");});}
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{filter=t.dataset.c;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===t));renderCourses();});
+function renderSlip(){const c=CONFIG.courses[sel];
+ $("slip").innerHTML=`<b>// ADMISSION SLIP (Sample)</b><br>Student: ${$("name").value||"—"}<br>Mobile: ${$("phone").value||"—"}<br>Course: <b>${c.name}</b><br>Muddat: ${c.months} mahine<br>Waqt: ${$("time").value}<br>Fees: <b>${fmt(c.fee)}</b>`;}
+["name","phone","time","note"].forEach(id=>$(id).addEventListener("input",renderSlip));
+$("courseSel").onchange=e=>{sel=+e.target.value;renderSlip();};
+$("form").onsubmit=e=>{e.preventDefault();const c=CONFIG.courses[sel];
+ const msg=`Assalamualaikum! ${CONFIG.business} admission:%0ANaam: ${encodeURIComponent($("name").value)}%0AMobile: ${encodeURIComponent($("phone").value)}%0ACourse: ${encodeURIComponent(c.name)} (${fmt(c.fee)} Sample)%0AWaqt: ${encodeURIComponent($("time").value)}%0ANote: ${encodeURIComponent($("note").value||"-")}`;
+ window.open(`https://wa.me/${CONFIG.whatsapp}?text=${msg}`,"_blank");};
+/* terminal typewriter */
+const lines=['<span class="g">$</span> hunar seekhna shuru karein','<span class="b">→</span> course: <span class="y">MS Office</span> ... <span class="g">ready</span>','<span class="b">→</span> course: <span class="y">Freelancing</span> ... <span class="g">ready</span>','<span class="b">→</span> certificate: <span class="p">course ke akhir mein</span>','<span class="g">$</span> admission --whatsapp <span class="cursor"></span>'];
+let li=0;$("termBody").innerHTML="";
+(function typeLine(){if(li>=lines.length)return;const d=document.createElement("div");d.innerHTML=lines[li++];$("termBody").appendChild(d);setTimeout(typeLine,650);})();
+/* typing demo */
+let sent="",startT=null,timer=null,sIdx=0;
+function newSentence(){sent=CONFIG.sentences[sIdx++%CONFIG.sentences.length];startT=null;clearInterval(timer);
+ $("typeBox").value="";$("wpm").textContent=0;$("acc").textContent="100%";$("secs").textContent="0s";$("verdict").textContent="";
+ paint("");}
+function paint(v){$("sentence").innerHTML=[...sent].map((ch,i)=>i<v.length?`<span class="${v[i]===ch?"ok":"bad"}">${ch}</span>`:ch).join("");}
+$("typeBox").addEventListener("input",e=>{const v=e.target.value;
+ if(!startT&&v.length){startT=Date.now();timer=setInterval(()=>{$("secs").textContent=Math.round((Date.now()-startT)/1000)+"s";},500);}
+ paint(v);
+ const mins=Math.max((Date.now()-startT)/60000,.01),words=v.trim()?v.trim().split(/\s+/).length:0;
+ const correct=[...v].filter((ch,i)=>ch===sent[i]).length;
+ const wpm=Math.round(words/mins),acc=v.length?Math.round(correct/v.length*100):100;
+ $("wpm").textContent=isFinite(wpm)?wpm:0;$("acc").textContent=acc+"%";
+ if(v.length>=sent.length){clearInterval(timer);
+  $("verdict").innerHTML=acc>=90&&wpm>=25?"🏆 Zabardast! Aapki typing office kaam ke liye tayyar hai.":acc>=75?"👍 Acha hai! Thodi practice aur, speed barh jayegi.":"💪 Koi baat nahi — hamare Basics course mein roz practice hoti hai.";}});
+$("again").onclick=newSentence;
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+renderCourses();renderSlip();newSentence();
+</script></body></html>
